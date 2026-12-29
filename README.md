@@ -40,7 +40,7 @@ Designed for workflows where pasting is blocked or inconvenient (such as browser
 2. **Clone the repository and run the setup script**:
 
    ```bash
-   git clone <your-repo-url>
+   git clone https://github.com/null-dreams/KeyStroke.git
    cd KeyStroke
    chmod +x setup.sh
    ./setup.sh
